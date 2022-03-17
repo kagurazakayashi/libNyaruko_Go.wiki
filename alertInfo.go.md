@@ -1,6 +1,10 @@
 # ./nyahttphandle/alertInfo.go
 **提示信息 JSON 模板**
 
+## 受支持的语言列表
+- `func AlertinfoLanguageList() []string`
+ - return []string 语言码数组
+
 ## 获取可以直接用于返回客户端的消息 JSON 模板
 - `func AlertInfoJson(w http.ResponseWriter, languageID int, massageID int) []byte`
  - `languageID` int    语言 ID
